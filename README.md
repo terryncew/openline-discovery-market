@@ -1,10 +1,14 @@
 # OpenLine · Discovery Market
 
-**A market that funds discovery — not prediction.**
+**Turn an idea into an experiment someone else can inspect.**
 
-Turn raw ideas into structured, testable **Opportunity Packs** with pre-registered falsifiers. Run the cheapest credible witnesses first. Emit auditable receipts.
+The browser demo creates a structured Opportunity Pack: a measurable
+claim, a condition that would disprove it, a witness plan ordered by
+cost, and a portable specification for handing the work to a reviewer.
+Open the local page without a wallet or login.
 
-No wallets. No logins. Just proof discipline.
+This demonstrates discovery intake and test planning, not live
+funding, escrow, settlement or independent scientific validation.
 
 ---
 
@@ -100,7 +104,7 @@ A structured `openline.science.v1` artifact designed for version control, CI wor
 
 A 0–100 score based on witness strength, cheat risk, setup burden, and time window.
 
-A score of **85 or higher** means the idea is probably ready to test this week.
+A score of **85 or higher** is the demo's heuristic suggestion to consider testing the idea; it is not a calibrated probability of success.
 
 ---
 
@@ -127,7 +131,7 @@ Most plans optimize for looking successful.
 
 Discovery Market optimizes for being wrong as fast and cheaply as possible, then learning from it.
 
-High-risk ideas get stricter falsifiers and better witness ordering. The market rewards real signal, not narrative.
+High-risk ideas get stricter falsifiers and better witness ordering. The proposed market would reward checkable results rather than narrative.
 
 An idea should earn more confidence only after it survives contact with reality.
 
